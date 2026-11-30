@@ -12,10 +12,12 @@ namespace csp.common {
 
 #nullable enable
 
-public class AssetDetailBlobChangedNetworkEventData : csp.common.NetworkEventData {
+public class AssetDetailBlobChangedNetworkEventData : global::System.IDisposable {
   private global::System.Runtime.InteropServices.HandleRef swigCPtr;
+  protected bool swigCMemOwn;
 
-  internal AssetDetailBlobChangedNetworkEventData(global::System.IntPtr cPtr, bool cMemoryOwn) : base(ConnectedSpacesPlatformDotNetPINVOKE.csp_common_AssetDetailBlobChangedNetworkEventData_SWIGUpcast(cPtr), cMemoryOwn) {
+  internal AssetDetailBlobChangedNetworkEventData(global::System.IntPtr cPtr, bool cMemoryOwn) {
+    swigCMemOwn = cMemoryOwn;
     swigCPtr = new global::System.Runtime.InteropServices.HandleRef(this, cPtr);
   }
 
@@ -36,7 +38,16 @@ public class AssetDetailBlobChangedNetworkEventData : csp.common.NetworkEventDat
     }
   }
 
-  protected override void Dispose(bool disposing) {
+  ~AssetDetailBlobChangedNetworkEventData() {
+    Dispose(false);
+  }
+
+  public void Dispose() {
+    Dispose(true);
+    global::System.GC.SuppressFinalize(this);
+  }
+
+  protected virtual void Dispose(bool disposing) {
     lock(this) {
       if (swigCPtr.Handle != global::System.IntPtr.Zero) {
         if (swigCMemOwn) {
@@ -45,7 +56,6 @@ public class AssetDetailBlobChangedNetworkEventData : csp.common.NetworkEventDat
         }
         swigCPtr = new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
       }
-      base.Dispose(disposing);
     }
   }
 

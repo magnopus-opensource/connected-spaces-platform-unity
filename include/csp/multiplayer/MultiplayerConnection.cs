@@ -74,8 +74,8 @@ public class MultiplayerConnection : global::System.IDisposable {
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
   }
 
-  public ulong GetClientId() {
-    ulong ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_MultiplayerConnection_GetClientId(swigCPtr);
+  public uint GetClientId() {
+    uint ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_MultiplayerConnection_GetClientId(swigCPtr);
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
     return ret;
   }
@@ -116,7 +116,7 @@ public class MultiplayerConnection : global::System.IDisposable {
     System.Threading.Tasks.TaskCompletionSource<csp.multiplayer.ErrorCode> tcs = 
         new System.Threading.Tasks.TaskCompletionSource<csp.multiplayer.ErrorCode>(System.Threading.Tasks.TaskCreationOptions.RunContinuationsAsynchronously);
 
-    /*@SWIG:/Users/runner/work/connected-spaces-platform-unity/connected-spaces-platform-unity/interface/swigutils/AsyncAdapters.i,129,MAKE_ROOTED_ASYNC_CALLBACK_BODY@*/
+    /*@SWIG:D:\a\connected-spaces-platform-unity\connected-spaces-platform-unity\interface\swigutils\AsyncAdapters.i,129,MAKE_ROOTED_ASYNC_CALLBACK_BODY@*/
     ConnectedSpacesPlatformDotNet.ErrorCodeCallback callback =
         new ConnectedSpacesPlatformDotNet.ErrorCodeCallback();
 

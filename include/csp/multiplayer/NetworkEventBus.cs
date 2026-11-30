@@ -64,7 +64,7 @@ public class NetworkEventBus : global::System.IDisposable {
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
   }
 
-  public void SendNetworkEventToClient(string EventName, csp.common.ReplicatedValueArray Args, ulong TargetClientId, ErrorCodeCallbackAdapter Callback) {
+  public void SendNetworkEventToClient(string EventName, csp.common.ReplicatedValueArray Args, uint TargetClientId, ErrorCodeCallbackAdapter Callback) {
     ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_NetworkEventBus_SendNetworkEventToClient(swigCPtr, EventName, csp.common.ReplicatedValueArray.getCPtr(Args), TargetClientId, ErrorCodeCallbackAdapter.getCPtr(Callback));
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
   }
@@ -153,7 +153,7 @@ public class NetworkEventBus : global::System.IDisposable {
     System.Threading.Tasks.TaskCompletionSource<csp.multiplayer.ErrorCode> tcs = 
         new System.Threading.Tasks.TaskCompletionSource<csp.multiplayer.ErrorCode>(System.Threading.Tasks.TaskCreationOptions.RunContinuationsAsynchronously);
 
-    /*@SWIG:/Users/runner/work/connected-spaces-platform-unity/connected-spaces-platform-unity/interface/swigutils/AsyncAdapters.i,129,MAKE_ROOTED_ASYNC_CALLBACK_BODY@*/
+    /*@SWIG:D:\a\connected-spaces-platform-unity\connected-spaces-platform-unity\interface\swigutils\AsyncAdapters.i,129,MAKE_ROOTED_ASYNC_CALLBACK_BODY@*/
     ConnectedSpacesPlatformDotNet.ErrorCodeCallback callback =
         new ConnectedSpacesPlatformDotNet.ErrorCodeCallback();
 
@@ -232,13 +232,13 @@ public class NetworkEventBus : global::System.IDisposable {
   }
 
 
-  public System.Threading.Tasks.Task<csp.multiplayer.ErrorCode> SendNetworkEventToClientAsync(string eventName,csp.common.ReplicatedValueArray args,ulong targetClientId, System.Action<float>? progressCallback = null)
+  public System.Threading.Tasks.Task<csp.multiplayer.ErrorCode> SendNetworkEventToClientAsync(string eventName,csp.common.ReplicatedValueArray args,uint targetClientId, System.Action<float>? progressCallback = null)
   {
     // Create a TaskCompletionSource to represent the async operation.
     System.Threading.Tasks.TaskCompletionSource<csp.multiplayer.ErrorCode> tcs = 
         new System.Threading.Tasks.TaskCompletionSource<csp.multiplayer.ErrorCode>(System.Threading.Tasks.TaskCreationOptions.RunContinuationsAsynchronously);
 
-    /*@SWIG:/Users/runner/work/connected-spaces-platform-unity/connected-spaces-platform-unity/interface/swigutils/AsyncAdapters.i,129,MAKE_ROOTED_ASYNC_CALLBACK_BODY@*/
+    /*@SWIG:D:\a\connected-spaces-platform-unity\connected-spaces-platform-unity\interface\swigutils\AsyncAdapters.i,129,MAKE_ROOTED_ASYNC_CALLBACK_BODY@*/
     ConnectedSpacesPlatformDotNet.ErrorCodeCallback callback =
         new ConnectedSpacesPlatformDotNet.ErrorCodeCallback();
 

@@ -1158,6 +1158,62 @@ public sealed class MaterialChangedCallback : MaterialChangedCallbackAdapter
 }
 
 
+public sealed class ScriptErrorCallback : ScriptErrorCallbackAdapter
+{
+    public ScriptErrorCallback(){}
+
+    public ScriptErrorCallback(System.Action<csp.systems.ScriptErrorData> callbackAction) 
+    {
+        Invoked += callbackAction;
+    }
+
+    private System.Action<csp.systems.ScriptErrorData>? _invoked;
+
+    public event System.Action<csp.systems.ScriptErrorData> Invoked
+    {
+        add 
+        {
+            // Make sure we keep the callback in memory, since we now have a subscriber that needs to use it.
+            if(!ConnectedSpacesPlatformDotNet.AsyncLifetime.IsRooted(this))
+            {
+                ConnectedSpacesPlatformDotNet.AsyncLifetime.Root(this);
+            }
+
+            if (_invoked == null)
+            {
+                // First subscriber.
+                _invoked = value;
+            }
+            else
+            {
+                // We already have a subscriber. Add the new one to the invocation list.
+                _invoked += value;
+            }
+        }
+        remove
+        {
+            if (_invoked == null)
+            {
+                // Nothing to do, we are trying to unsubscribe when the action is already unavailable.
+                return;
+            }
+
+            _invoked -= value;
+            if (!HasSubscribers)
+            {
+                // No subscriber left, so we remove the callback from the root to avoid memory leaks.
+                ConnectedSpacesPlatformDotNet.AsyncLifetime.Unroot(this);
+            }
+        }
+    }
+
+    public bool HasSubscribers => _invoked != null && _invoked.GetInvocationList().Length > 0;
+
+    public override void Call(csp.systems.ScriptErrorData errorData)
+        => _invoked?.Invoke(errorData);
+}
+
+
 public sealed class LoginTokenInfoCallback : LoginTokenInfoResultCallbackAdapter
 {
     public LoginTokenInfoCallback(){}
@@ -4066,286 +4122,6 @@ public sealed class ApplicationSettingsResultCallback : ApplicationSettingsResul
     public bool HasSubscribers => _invoked != null && _invoked.GetInvocationList().Length > 0;
 
     public override void Call(csp.systems.ApplicationSettingsResult result)
-        => _invoked?.Invoke(result);
-}
-
-
-public sealed class FeatureLimitCallback : FeatureLimitCallbackAdapter
-{
-    public FeatureLimitCallback(){}
-
-    public FeatureLimitCallback(System.Action<csp.systems.FeatureLimitResult> callbackAction) 
-    {
-        Invoked += callbackAction;
-    }
-
-    private System.Action<csp.systems.FeatureLimitResult>? _invoked;
-
-    public event System.Action<csp.systems.FeatureLimitResult> Invoked
-    {
-        add 
-        {
-            // Make sure we keep the callback in memory, since we now have a subscriber that needs to use it.
-            if(!ConnectedSpacesPlatformDotNet.AsyncLifetime.IsRooted(this))
-            {
-                ConnectedSpacesPlatformDotNet.AsyncLifetime.Root(this);
-            }
-
-            if (_invoked == null)
-            {
-                // First subscriber.
-                _invoked = value;
-            }
-            else
-            {
-                // We already have a subscriber. Add the new one to the invocation list.
-                _invoked += value;
-            }
-        }
-        remove
-        {
-            if (_invoked == null)
-            {
-                // Nothing to do, we are trying to unsubscribe when the action is already unavailable.
-                return;
-            }
-
-            _invoked -= value;
-            if (!HasSubscribers)
-            {
-                // No subscriber left, so we remove the callback from the root to avoid memory leaks.
-                ConnectedSpacesPlatformDotNet.AsyncLifetime.Unroot(this);
-            }
-        }
-    }
-
-    public bool HasSubscribers => _invoked != null && _invoked.GetInvocationList().Length > 0;
-
-    public override void Call(csp.systems.FeatureLimitResult featureLimitResult)
-        => _invoked?.Invoke(featureLimitResult);
-}
-
-
-public sealed class FeaturesLimitCallback : FeaturesLimitCallbackAdapter
-{
-    public FeaturesLimitCallback(){}
-
-    public FeaturesLimitCallback(System.Action<csp.systems.FeaturesLimitResult> callbackAction) 
-    {
-        Invoked += callbackAction;
-    }
-
-    private System.Action<csp.systems.FeaturesLimitResult>? _invoked;
-
-    public event System.Action<csp.systems.FeaturesLimitResult> Invoked
-    {
-        add 
-        {
-            // Make sure we keep the callback in memory, since we now have a subscriber that needs to use it.
-            if(!ConnectedSpacesPlatformDotNet.AsyncLifetime.IsRooted(this))
-            {
-                ConnectedSpacesPlatformDotNet.AsyncLifetime.Root(this);
-            }
-
-            if (_invoked == null)
-            {
-                // First subscriber.
-                _invoked = value;
-            }
-            else
-            {
-                // We already have a subscriber. Add the new one to the invocation list.
-                _invoked += value;
-            }
-        }
-        remove
-        {
-            if (_invoked == null)
-            {
-                // Nothing to do, we are trying to unsubscribe when the action is already unavailable.
-                return;
-            }
-
-            _invoked -= value;
-            if (!HasSubscribers)
-            {
-                // No subscriber left, so we remove the callback from the root to avoid memory leaks.
-                ConnectedSpacesPlatformDotNet.AsyncLifetime.Unroot(this);
-            }
-        }
-    }
-
-    public bool HasSubscribers => _invoked != null && _invoked.GetInvocationList().Length > 0;
-
-    public override void Call(csp.systems.FeaturesLimitResult result)
-        => _invoked?.Invoke(result);
-}
-
-
-public sealed class UserTierCallback : UserTierCallbackAdapter
-{
-    public UserTierCallback(){}
-
-    public UserTierCallback(System.Action<csp.systems.UserTierResult> callbackAction) 
-    {
-        Invoked += callbackAction;
-    }
-
-    private System.Action<csp.systems.UserTierResult>? _invoked;
-
-    public event System.Action<csp.systems.UserTierResult> Invoked
-    {
-        add 
-        {
-            // Make sure we keep the callback in memory, since we now have a subscriber that needs to use it.
-            if(!ConnectedSpacesPlatformDotNet.AsyncLifetime.IsRooted(this))
-            {
-                ConnectedSpacesPlatformDotNet.AsyncLifetime.Root(this);
-            }
-
-            if (_invoked == null)
-            {
-                // First subscriber.
-                _invoked = value;
-            }
-            else
-            {
-                // We already have a subscriber. Add the new one to the invocation list.
-                _invoked += value;
-            }
-        }
-        remove
-        {
-            if (_invoked == null)
-            {
-                // Nothing to do, we are trying to unsubscribe when the action is already unavailable.
-                return;
-            }
-
-            _invoked -= value;
-            if (!HasSubscribers)
-            {
-                // No subscriber left, so we remove the callback from the root to avoid memory leaks.
-                ConnectedSpacesPlatformDotNet.AsyncLifetime.Unroot(this);
-            }
-        }
-    }
-
-    public bool HasSubscribers => _invoked != null && _invoked.GetInvocationList().Length > 0;
-
-    public override void Call(csp.systems.UserTierResult result)
-        => _invoked?.Invoke(result);
-}
-
-
-public sealed class FeatureQuotaCallback : FeatureQuotaCallbackAdapter
-{
-    public FeatureQuotaCallback(){}
-
-    public FeatureQuotaCallback(System.Action<csp.systems.FeatureQuotaResult> callbackAction) 
-    {
-        Invoked += callbackAction;
-    }
-
-    private System.Action<csp.systems.FeatureQuotaResult>? _invoked;
-
-    public event System.Action<csp.systems.FeatureQuotaResult> Invoked
-    {
-        add 
-        {
-            // Make sure we keep the callback in memory, since we now have a subscriber that needs to use it.
-            if(!ConnectedSpacesPlatformDotNet.AsyncLifetime.IsRooted(this))
-            {
-                ConnectedSpacesPlatformDotNet.AsyncLifetime.Root(this);
-            }
-
-            if (_invoked == null)
-            {
-                // First subscriber.
-                _invoked = value;
-            }
-            else
-            {
-                // We already have a subscriber. Add the new one to the invocation list.
-                _invoked += value;
-            }
-        }
-        remove
-        {
-            if (_invoked == null)
-            {
-                // Nothing to do, we are trying to unsubscribe when the action is already unavailable.
-                return;
-            }
-
-            _invoked -= value;
-            if (!HasSubscribers)
-            {
-                // No subscriber left, so we remove the callback from the root to avoid memory leaks.
-                ConnectedSpacesPlatformDotNet.AsyncLifetime.Unroot(this);
-            }
-        }
-    }
-
-    public bool HasSubscribers => _invoked != null && _invoked.GetInvocationList().Length > 0;
-
-    public override void Call(csp.systems.FeatureQuotaResult result)
-        => _invoked?.Invoke(result);
-}
-
-
-public sealed class FeaturesQuotaCallback : FeaturesQuotaCallbackAdapter
-{
-    public FeaturesQuotaCallback(){}
-
-    public FeaturesQuotaCallback(System.Action<csp.systems.FeaturesQuotaResult> callbackAction) 
-    {
-        Invoked += callbackAction;
-    }
-
-    private System.Action<csp.systems.FeaturesQuotaResult>? _invoked;
-
-    public event System.Action<csp.systems.FeaturesQuotaResult> Invoked
-    {
-        add 
-        {
-            // Make sure we keep the callback in memory, since we now have a subscriber that needs to use it.
-            if(!ConnectedSpacesPlatformDotNet.AsyncLifetime.IsRooted(this))
-            {
-                ConnectedSpacesPlatformDotNet.AsyncLifetime.Root(this);
-            }
-
-            if (_invoked == null)
-            {
-                // First subscriber.
-                _invoked = value;
-            }
-            else
-            {
-                // We already have a subscriber. Add the new one to the invocation list.
-                _invoked += value;
-            }
-        }
-        remove
-        {
-            if (_invoked == null)
-            {
-                // Nothing to do, we are trying to unsubscribe when the action is already unavailable.
-                return;
-            }
-
-            _invoked -= value;
-            if (!HasSubscribers)
-            {
-                // No subscriber left, so we remove the callback from the root to avoid memory leaks.
-                ConnectedSpacesPlatformDotNet.AsyncLifetime.Unroot(this);
-            }
-        }
-    }
-
-    public bool HasSubscribers => _invoked != null && _invoked.GetInvocationList().Length > 0;
-
-    public override void Call(csp.systems.FeaturesQuotaResult result)
         => _invoked?.Invoke(result);
 }
 

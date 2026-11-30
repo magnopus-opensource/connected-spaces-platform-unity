@@ -23,6 +23,8 @@ public enum ImagePropertyKeys : ushort {
   IsARVisible,
   IsEmissive,
   IsVirtualVisible,
+  BlendType,
+  AlphaTest,
   Num
 }
 

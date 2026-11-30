@@ -86,6 +86,85 @@ public class ScriptSystem : IJSScriptRunner, global::System.IDisposable {
     return ret;
   }
 
+  public void SetScriptErrorCallback(ScriptErrorCallbackAdapter Callback) {
+    ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_ScriptSystem_SetScriptErrorCallback(swigCPtr, ScriptErrorCallbackAdapter.getCPtr(Callback));
+    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+
+    // Single native action adapter instance for this event
+    private ConnectedSpacesPlatformDotNet.ScriptErrorCallback? _OnScriptErrorAdapter;
+
+    /// <summary>
+    /// C# event exposing the native callback.
+    /// Subscribers are automatically registered/unregistered with native code.
+    /// </summary>
+    public event System.Action<csp.systems.ScriptErrorData> OnScriptError
+    {
+        add
+        {
+            // Prevent registration into unassigned or dead memory slots (e.g., during hot restarts)
+            if (swigCPtr.Handle == global::System.IntPtr.Zero)
+            {
+                var eventName = nameof(OnScriptError);
+
+                System.Console.Error.WriteLine($"[CSP] Cannot subscribe to {eventName}: The underlying native C++ instance handle is unassigned or has been destroyed.");
+
+                return;
+            }
+
+            if (_OnScriptErrorAdapter == null)
+            {
+                // First subscriber, create adapter. Note that this automatically subscribes the passed value.
+                _OnScriptErrorAdapter = new ConnectedSpacesPlatformDotNet.ScriptErrorCallback(value);
+                // Register with native code
+                SetScriptErrorCallback(_OnScriptErrorAdapter);
+            }
+            else
+            {
+                // We already had an adapter existing, just subscribe to the event.
+                _OnScriptErrorAdapter!.Invoked += value;
+                // Note: we should not need to call the SetScriptErrorCallback again since it was supposed to be set on adapter creation.
+            }
+        }
+        remove
+        {
+            if (_OnScriptErrorAdapter == null)
+            {
+                // This should not happen
+                var eventNameAdapter = nameof(_OnScriptErrorAdapter);
+                var eventName = nameof(OnScriptError);
+
+                System.Console.Error.WriteLine($"{eventNameAdapter} is null when trying to remove subscriber from {eventName}.");
+
+                return;
+            }
+
+            _OnScriptErrorAdapter.Invoked -= value;
+
+            if (!_OnScriptErrorAdapter.HasSubscribers)
+            {
+                // Unregister from native code, unless the native instance is already gone (e.g. disposed before its
+                // subscribers unsubscribed). Calling into native with a null handle crashes.
+                if (swigCPtr.Handle != global::System.IntPtr.Zero)
+                {
+                    SetScriptErrorCallback(null);
+                }
+                else
+                {
+                    var eventName = nameof(OnScriptError);
+
+                    System.Console.Error.WriteLine($"[CSP] Skipped unregistering {eventName} from native code: The underlying native C++ instance handle is unassigned or has been destroyed.");
+
+                }
+
+                // No more subscribers, clean up adapter
+                _OnScriptErrorAdapter = null;
+            }
+        }
+    }
+
+
 }
 
 }
