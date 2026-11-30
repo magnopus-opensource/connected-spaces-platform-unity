@@ -90,13 +90,6 @@ public class SystemsManager : global::System.IDisposable {
     return ret;
   }
 
-  public csp.systems.VoipSystem GetVoipSystem() {
-    global::System.IntPtr cPtr = ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_SystemsManager_GetVoipSystem(swigCPtr);
-    csp.systems.VoipSystem ret = (cPtr == global::System.IntPtr.Zero) ? null : new csp.systems.VoipSystem(cPtr, false);
-    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
-    return ret;
-  }
-
   public csp.systems.ScriptSystem GetScriptSystem() {
     global::System.IntPtr cPtr = ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_SystemsManager_GetScriptSystem(swigCPtr);
     csp.systems.ScriptSystem ret = (cPtr == global::System.IntPtr.Zero) ? null : new csp.systems.ScriptSystem(cPtr, false);
@@ -163,13 +156,6 @@ public class SystemsManager : global::System.IDisposable {
   public csp.systems.ECommerceSystem GetECommerceSystem() {
     global::System.IntPtr cPtr = ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_SystemsManager_GetECommerceSystem(swigCPtr);
     csp.systems.ECommerceSystem ret = (cPtr == global::System.IntPtr.Zero) ? null : new csp.systems.ECommerceSystem(cPtr, false);
-    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
-    return ret;
-  }
-
-  public csp.systems.QuotaSystem GetQuotaSystem() {
-    global::System.IntPtr cPtr = ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_SystemsManager_GetQuotaSystem(swigCPtr);
-    csp.systems.QuotaSystem ret = (cPtr == global::System.IntPtr.Zero) ? null : new csp.systems.QuotaSystem(cPtr, false);
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
     return ret;
   }

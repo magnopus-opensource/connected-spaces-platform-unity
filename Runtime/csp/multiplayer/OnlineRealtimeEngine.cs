@@ -224,8 +224,8 @@ public class OnlineRealtimeEngine : IRealtimeEngine, global::System.IDisposable 
     return ret;
   }
 
-  public ulong GetLeaderId() {
-    ulong ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_OnlineRealtimeEngine_GetLeaderId(swigCPtr);
+  public uint GetLeaderId() {
+    uint ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_OnlineRealtimeEngine_GetLeaderId(swigCPtr);
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
     return ret;
   }

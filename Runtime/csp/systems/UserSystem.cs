@@ -184,8 +184,8 @@ public class UserSystem : csp.systems.SystemBase {
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
   }
 
-  public void GetCheckoutSessionUrl(csp.systems.TierNames Tier, StringResultCallbackAdapter Callback) {
-    ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_UserSystem_GetCheckoutSessionUrl(swigCPtr, (int)Tier, StringResultCallbackAdapter.getCPtr(Callback));
+  public void GetCheckoutSessionUrl(string TierName, StringResultCallbackAdapter Callback) {
+    ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_UserSystem_GetCheckoutSessionUrl(swigCPtr, TierName, StringResultCallbackAdapter.getCPtr(Callback));
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
   }
 
@@ -1897,7 +1897,7 @@ public class UserSystem : csp.systems.SystemBase {
   }
 
 
-  public System.Threading.Tasks.Task<csp.systems.StringResult> GetCheckoutSessionUrlAsync(csp.systems.TierNames tier, System.Action<float>? progressCallback = null)
+  public System.Threading.Tasks.Task<csp.systems.StringResult> GetCheckoutSessionUrlAsync(string tierName, System.Action<float>? progressCallback = null)
   {
     // Create a TaskCompletionSource to represent the async operation.
     System.Threading.Tasks.TaskCompletionSource<csp.systems.StringResult> tcs = 
@@ -1976,7 +1976,7 @@ public class UserSystem : csp.systems.SystemBase {
 
     // Run the method with the provided arguments and the callback
     // callback is defined in MAKE_AWAITABLE_CALLBACK_BODY
-    GetCheckoutSessionUrl(tier, callback);
+    GetCheckoutSessionUrl(tierName, callback);
 
     return tcs.Task;
   }

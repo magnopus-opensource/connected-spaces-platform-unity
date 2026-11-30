@@ -74,8 +74,8 @@ public class MultiplayerConnection : global::System.IDisposable {
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
   }
 
-  public ulong GetClientId() {
-    ulong ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_MultiplayerConnection_GetClientId(swigCPtr);
+  public uint GetClientId() {
+    uint ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_MultiplayerConnection_GetClientId(swigCPtr);
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
     return ret;
   }

@@ -210,6 +210,28 @@ public class ImageSpaceComponent : csp.multiplayer.ComponentBase, ITransformComp
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
   }
 
+  public csp.multiplayer.BlendType GetBlendType() {
+    csp.multiplayer.BlendType ret = (csp.multiplayer.BlendType)ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_ImageSpaceComponent_GetBlendType(swigCPtr);
+    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public void SetBlendType(csp.multiplayer.BlendType blendType) {
+    ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_ImageSpaceComponent_SetBlendType(swigCPtr, (int)blendType);
+    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
+  }
+
+  public float GetAlphaTest() {
+    float ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_ImageSpaceComponent_GetAlphaTest(swigCPtr);
+    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public void SetAlphaTest(float Value) {
+    ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_ImageSpaceComponent_SetAlphaTest(swigCPtr, Value);
+    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
+  }
+
   public bool GetIsEmissive() {
     bool ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_ImageSpaceComponent_GetIsEmissive(swigCPtr);
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();

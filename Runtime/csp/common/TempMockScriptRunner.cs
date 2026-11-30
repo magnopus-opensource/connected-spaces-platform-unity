@@ -104,8 +104,8 @@ public class TempMockScriptRunner : IJSScriptRunner, global::System.IDisposable 
     return ret;
   }
 
-  public bool CreateContext(long arg0) {
-    bool ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_common_TempMockScriptRunner_CreateContext(swigCPtr, arg0);
+  public bool CreateContext(long arg0, SWIGTYPE_p_std__functionT_String_fF_t arg1) {
+    bool ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_common_TempMockScriptRunner_CreateContext(swigCPtr, arg0, SWIGTYPE_p_std__functionT_String_fF_t.getCPtr(arg1));
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
     return ret;
   }

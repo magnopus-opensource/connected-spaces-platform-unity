@@ -8,20 +8,12 @@
 // the SWIG interface file instead.
 //------------------------------------------------------------------------------
 
-namespace csp.systems {
+namespace csp.multiplayer {
 
-public enum TierFeatures {
-  SpaceOwner = 0,
-  ScopeConcurrentUsers,
-  ObjectCaptureUpload,
-  AudioVideoUpload,
-  TotalUploadSizeInKilobytes,
-  Agora,
-  OpenAI,
-  GoogleGenAI,
-  Shopify,
-  TicketedSpace,
-  Invalid
+public enum BlendType {
+  Opaque = 0,
+  Blend,
+  Mask
 }
 
 }

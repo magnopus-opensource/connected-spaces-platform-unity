@@ -12,10 +12,12 @@ namespace csp.common {
 
 #nullable enable
 
-public class SequenceChangedNetworkEventData : csp.common.NetworkEventData {
+public class SequenceChangedNetworkEventData : global::System.IDisposable {
   private global::System.Runtime.InteropServices.HandleRef swigCPtr;
+  protected bool swigCMemOwn;
 
-  internal SequenceChangedNetworkEventData(global::System.IntPtr cPtr, bool cMemoryOwn) : base(ConnectedSpacesPlatformDotNetPINVOKE.csp_common_SequenceChangedNetworkEventData_SWIGUpcast(cPtr), cMemoryOwn) {
+  internal SequenceChangedNetworkEventData(global::System.IntPtr cPtr, bool cMemoryOwn) {
+    swigCMemOwn = cMemoryOwn;
     swigCPtr = new global::System.Runtime.InteropServices.HandleRef(this, cPtr);
   }
 
@@ -36,7 +38,16 @@ public class SequenceChangedNetworkEventData : csp.common.NetworkEventData {
     }
   }
 
-  protected override void Dispose(bool disposing) {
+  ~SequenceChangedNetworkEventData() {
+    Dispose(false);
+  }
+
+  public void Dispose() {
+    Dispose(true);
+    global::System.GC.SuppressFinalize(this);
+  }
+
+  protected virtual void Dispose(bool disposing) {
     lock(this) {
       if (swigCPtr.Handle != global::System.IntPtr.Zero) {
         if (swigCMemOwn) {
@@ -45,7 +56,6 @@ public class SequenceChangedNetworkEventData : csp.common.NetworkEventData {
         }
         swigCPtr = new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
       }
-      base.Dispose(disposing);
     }
   }
 

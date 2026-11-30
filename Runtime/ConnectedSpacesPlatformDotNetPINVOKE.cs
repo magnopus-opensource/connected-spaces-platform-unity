@@ -502,18 +502,6 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_OptEThirdPartyPlatform_HasValue")]
   public static extern bool csp_common_OptEThirdPartyPlatform_HasValue(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_FeatureLimitCallbackAdapter")]
-  public static extern void delete_FeatureLimitCallbackAdapter(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_FeatureLimitCallbackAdapter_Call")]
-  public static extern void FeatureLimitCallbackAdapter_Call(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_FeatureLimitCallbackAdapter")]
-  public static extern global::System.IntPtr new_FeatureLimitCallbackAdapter();
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_FeatureLimitCallbackAdapter_director_connect")]
-  public static extern void FeatureLimitCallbackAdapter_director_connect(global::System.Runtime.InteropServices.HandleRef jarg1, FeatureLimitCallbackAdapter.SwigDelegateFeatureLimitCallbackAdapter_0 delegate0);
-
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_NullResultCallbackAdapter")]
   public static extern void delete_NullResultCallbackAdapter(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -1042,54 +1030,6 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_AvatarInfoResultCallbackAdapter_director_connect")]
   public static extern void AvatarInfoResultCallbackAdapter_director_connect(global::System.Runtime.InteropServices.HandleRef jarg1, AvatarInfoResultCallbackAdapter.SwigDelegateAvatarInfoResultCallbackAdapter_0 delegate0);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_FeaturesLimitCallbackAdapter")]
-  public static extern void delete_FeaturesLimitCallbackAdapter(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_FeaturesLimitCallbackAdapter_Call")]
-  public static extern void FeaturesLimitCallbackAdapter_Call(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_FeaturesLimitCallbackAdapter")]
-  public static extern global::System.IntPtr new_FeaturesLimitCallbackAdapter();
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_FeaturesLimitCallbackAdapter_director_connect")]
-  public static extern void FeaturesLimitCallbackAdapter_director_connect(global::System.Runtime.InteropServices.HandleRef jarg1, FeaturesLimitCallbackAdapter.SwigDelegateFeaturesLimitCallbackAdapter_0 delegate0);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_UserTierCallbackAdapter")]
-  public static extern void delete_UserTierCallbackAdapter(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_UserTierCallbackAdapter_Call")]
-  public static extern void UserTierCallbackAdapter_Call(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_UserTierCallbackAdapter")]
-  public static extern global::System.IntPtr new_UserTierCallbackAdapter();
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_UserTierCallbackAdapter_director_connect")]
-  public static extern void UserTierCallbackAdapter_director_connect(global::System.Runtime.InteropServices.HandleRef jarg1, UserTierCallbackAdapter.SwigDelegateUserTierCallbackAdapter_0 delegate0);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_FeatureQuotaCallbackAdapter")]
-  public static extern void delete_FeatureQuotaCallbackAdapter(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_FeatureQuotaCallbackAdapter_Call")]
-  public static extern void FeatureQuotaCallbackAdapter_Call(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_FeatureQuotaCallbackAdapter")]
-  public static extern global::System.IntPtr new_FeatureQuotaCallbackAdapter();
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_FeatureQuotaCallbackAdapter_director_connect")]
-  public static extern void FeatureQuotaCallbackAdapter_director_connect(global::System.Runtime.InteropServices.HandleRef jarg1, FeatureQuotaCallbackAdapter.SwigDelegateFeatureQuotaCallbackAdapter_0 delegate0);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_FeaturesQuotaCallbackAdapter")]
-  public static extern void delete_FeaturesQuotaCallbackAdapter(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_FeaturesQuotaCallbackAdapter_Call")]
-  public static extern void FeaturesQuotaCallbackAdapter_Call(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_FeaturesQuotaCallbackAdapter")]
-  public static extern global::System.IntPtr new_FeaturesQuotaCallbackAdapter();
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_FeaturesQuotaCallbackAdapter_director_connect")]
-  public static extern void FeaturesQuotaCallbackAdapter_director_connect(global::System.Runtime.InteropServices.HandleRef jarg1, FeaturesQuotaCallbackAdapter.SwigDelegateFeaturesQuotaCallbackAdapter_0 delegate0);
-
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_ProductInfoResultCallbackAdapter")]
   public static extern void delete_ProductInfoResultCallbackAdapter(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -1317,6 +1257,18 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_AnchorResolutionResultCallbackAdapter_director_connect")]
   public static extern void AnchorResolutionResultCallbackAdapter_director_connect(global::System.Runtime.InteropServices.HandleRef jarg1, AnchorResolutionResultCallbackAdapter.SwigDelegateAnchorResolutionResultCallbackAdapter_0 delegate0);
+
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_ScriptErrorCallbackAdapter")]
+  public static extern void delete_ScriptErrorCallbackAdapter(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_ScriptErrorCallbackAdapter_Call")]
+  public static extern void ScriptErrorCallbackAdapter_Call(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_ScriptErrorCallbackAdapter")]
+  public static extern global::System.IntPtr new_ScriptErrorCallbackAdapter();
+
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_ScriptErrorCallbackAdapter_director_connect")]
+  public static extern void ScriptErrorCallbackAdapter_director_connect(global::System.Runtime.InteropServices.HandleRef jarg1, ScriptErrorCallbackAdapter.SwigDelegateScriptErrorCallbackAdapter_0 delegate0);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_SequenceResultCallbackAdapter")]
   public static extern void delete_SequenceResultCallbackAdapter(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -6962,7 +6914,7 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   public static extern global::System.IntPtr csp_common_TempMockScriptRunner_GetModule(global::System.Runtime.InteropServices.HandleRef jarg1, long jarg2, string jarg3);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_TempMockScriptRunner_CreateContext")]
-  public static extern bool csp_common_TempMockScriptRunner_CreateContext(global::System.Runtime.InteropServices.HandleRef jarg1, long jarg2);
+  public static extern bool csp_common_TempMockScriptRunner_CreateContext(global::System.Runtime.InteropServices.HandleRef jarg1, long jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_TempMockScriptRunner_DestroyContext")]
   public static extern bool csp_common_TempMockScriptRunner_DestroyContext(global::System.Runtime.InteropServices.HandleRef jarg1, long jarg2);
@@ -7271,7 +7223,7 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   public static extern void csp_multiplayer_MultiplayerConnection_SetNetworkInterruptionCallback(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_MultiplayerConnection_GetClientId")]
-  public static extern ulong csp_multiplayer_MultiplayerConnection_GetClientId(global::System.Runtime.InteropServices.HandleRef jarg1);
+  public static extern uint csp_multiplayer_MultiplayerConnection_GetClientId(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_MultiplayerConnection_GetConnectionState")]
   public static extern int csp_multiplayer_MultiplayerConnection_GetConnectionState(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -7316,7 +7268,7 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   public static extern void csp_multiplayer_NetworkEventBus_SendNetworkEvent(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_NetworkEventBus_SendNetworkEventToClient")]
-  public static extern void csp_multiplayer_NetworkEventBus_SendNetworkEventToClient(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, ulong jarg4, global::System.Runtime.InteropServices.HandleRef jarg5);
+  public static extern void csp_multiplayer_NetworkEventBus_SendNetworkEventToClient(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, uint jarg4, global::System.Runtime.InteropServices.HandleRef jarg5);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_NetworkEventBus_ListenCustomNetworkEvent")]
   public static extern void csp_multiplayer_NetworkEventBus_ListenCustomNetworkEvent(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, string jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
@@ -7520,7 +7472,7 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   public static extern bool csp_multiplayer_OnlineRealtimeEngine_IsLeaderElectionEnabled(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_OnlineRealtimeEngine_GetLeaderId")]
-  public static extern ulong csp_multiplayer_OnlineRealtimeEngine_GetLeaderId(global::System.Runtime.InteropServices.HandleRef jarg1);
+  public static extern uint csp_multiplayer_OnlineRealtimeEngine_GetLeaderId(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_OnlineRealtimeEngine_GetEntityPatchRateLimitEnabled")]
   public static extern bool csp_multiplayer_OnlineRealtimeEngine_GetEntityPatchRateLimitEnabled(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -9229,6 +9181,18 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_ImageSpaceComponent_SetDisplayMode")]
   public static extern void csp_multiplayer_ImageSpaceComponent_SetDisplayMode(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_ImageSpaceComponent_GetBlendType")]
+  public static extern int csp_multiplayer_ImageSpaceComponent_GetBlendType(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_ImageSpaceComponent_SetBlendType")]
+  public static extern void csp_multiplayer_ImageSpaceComponent_SetBlendType(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_ImageSpaceComponent_GetAlphaTest")]
+  public static extern float csp_multiplayer_ImageSpaceComponent_GetAlphaTest(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_ImageSpaceComponent_SetAlphaTest")]
+  public static extern void csp_multiplayer_ImageSpaceComponent_SetAlphaTest(global::System.Runtime.InteropServices.HandleRef jarg1, float jarg2);
+
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_ImageSpaceComponent_GetIsEmissive")]
   public static extern bool csp_multiplayer_ImageSpaceComponent_GetIsEmissive(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -10081,9 +10045,6 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_SystemsManager_GetAssetSystem")]
   public static extern global::System.IntPtr csp_systems_SystemsManager_GetAssetSystem(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_SystemsManager_GetVoipSystem")]
-  public static extern global::System.IntPtr csp_systems_SystemsManager_GetVoipSystem(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_SystemsManager_GetScriptSystem")]
   public static extern global::System.IntPtr csp_systems_SystemsManager_GetScriptSystem(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -10113,9 +10074,6 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_SystemsManager_GetECommerceSystem")]
   public static extern global::System.IntPtr csp_systems_SystemsManager_GetECommerceSystem(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_SystemsManager_GetQuotaSystem")]
-  public static extern global::System.IntPtr csp_systems_SystemsManager_GetQuotaSystem(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_SystemsManager_GetSequenceSystem")]
   public static extern global::System.IntPtr csp_systems_SystemsManager_GetSequenceSystem(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -11611,140 +11569,29 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_MaintenanceSystem_GetMaintenanceInfo")]
   public static extern void csp_systems_MaintenanceSystem_GetMaintenanceInfo(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_systems_FeatureLimitInfo")]
-  public static extern global::System.IntPtr new_csp_systems_FeatureLimitInfo();
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ScriptErrorData_ContextId_set")]
+  public static extern void csp_systems_ScriptErrorData_ContextId_set(global::System.Runtime.InteropServices.HandleRef jarg1, long jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureLimitInfo_FeatureName_set")]
-  public static extern void csp_systems_FeatureLimitInfo_FeatureName_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ScriptErrorData_ContextId_get")]
+  public static extern long csp_systems_ScriptErrorData_ContextId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureLimitInfo_FeatureName_get")]
-  public static extern int csp_systems_FeatureLimitInfo_FeatureName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ScriptErrorData_ScriptName_set")]
+  public static extern void csp_systems_ScriptErrorData_ScriptName_set(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureLimitInfo_ActivityCount_set")]
-  public static extern void csp_systems_FeatureLimitInfo_ActivityCount_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ScriptErrorData_ScriptName_get")]
+  public static extern string csp_systems_ScriptErrorData_ScriptName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureLimitInfo_ActivityCount_get")]
-  public static extern int csp_systems_FeatureLimitInfo_ActivityCount_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ScriptErrorData_ErrorMessage_set")]
+  public static extern void csp_systems_ScriptErrorData_ErrorMessage_set(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureLimitInfo_Limit_set")]
-  public static extern void csp_systems_FeatureLimitInfo_Limit_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ScriptErrorData_ErrorMessage_get")]
+  public static extern string csp_systems_ScriptErrorData_ErrorMessage_get(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureLimitInfo_Limit_get")]
-  public static extern int csp_systems_FeatureLimitInfo_Limit_get(global::System.Runtime.InteropServices.HandleRef jarg1);
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_systems_ScriptErrorData")]
+  public static extern global::System.IntPtr new_csp_systems_ScriptErrorData();
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_FeatureLimitInfo")]
-  public static extern void delete_csp_systems_FeatureLimitInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_systems_UserTierInfo")]
-  public static extern global::System.IntPtr new_csp_systems_UserTierInfo();
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserTierInfo_AssignToType_set")]
-  public static extern void csp_systems_UserTierInfo_AssignToType_set(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserTierInfo_AssignToType_get")]
-  public static extern string csp_systems_UserTierInfo_AssignToType_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserTierInfo_AssignToId_set")]
-  public static extern void csp_systems_UserTierInfo_AssignToId_set(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserTierInfo_AssignToId_get")]
-  public static extern string csp_systems_UserTierInfo_AssignToId_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserTierInfo_TierName_set")]
-  public static extern void csp_systems_UserTierInfo_TierName_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserTierInfo_TierName_get")]
-  public static extern int csp_systems_UserTierInfo_TierName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_UserTierInfo")]
-  public static extern void delete_csp_systems_UserTierInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_systems_FeatureQuotaInfo")]
-  public static extern global::System.IntPtr new_csp_systems_FeatureQuotaInfo();
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureQuotaInfo_FeatureName_set")]
-  public static extern void csp_systems_FeatureQuotaInfo_FeatureName_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureQuotaInfo_FeatureName_get")]
-  public static extern int csp_systems_FeatureQuotaInfo_FeatureName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureQuotaInfo_TierName_set")]
-  public static extern void csp_systems_FeatureQuotaInfo_TierName_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureQuotaInfo_TierName_get")]
-  public static extern int csp_systems_FeatureQuotaInfo_TierName_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureQuotaInfo_Limit_set")]
-  public static extern void csp_systems_FeatureQuotaInfo_Limit_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureQuotaInfo_Limit_get")]
-  public static extern int csp_systems_FeatureQuotaInfo_Limit_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureQuotaInfo_Period_set")]
-  public static extern void csp_systems_FeatureQuotaInfo_Period_set(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureQuotaInfo_Period_get")]
-  public static extern int csp_systems_FeatureQuotaInfo_Period_get(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_FeatureQuotaInfo")]
-  public static extern void delete_csp_systems_FeatureQuotaInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeaturesLimitResult_GetFeaturesLimitInfo")]
-  public static extern global::System.IntPtr csp_systems_FeaturesLimitResult_GetFeaturesLimitInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_FeaturesLimitResult")]
-  public static extern void delete_csp_systems_FeaturesLimitResult(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureLimitResult_GetFeatureLimitInfo")]
-  public static extern global::System.IntPtr csp_systems_FeatureLimitResult_GetFeatureLimitInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_FeatureLimitResult")]
-  public static extern void delete_csp_systems_FeatureLimitResult(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserTierResult_GetUserTierInfo")]
-  public static extern global::System.IntPtr csp_systems_UserTierResult_GetUserTierInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_UserTierResult")]
-  public static extern void delete_csp_systems_UserTierResult(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureQuotaResult_GetFeatureQuotaInfo")]
-  public static extern global::System.IntPtr csp_systems_FeatureQuotaResult_GetFeatureQuotaInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_FeatureQuotaResult")]
-  public static extern void delete_csp_systems_FeatureQuotaResult(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeaturesQuotaResult_GetFeaturesQuotaInfo")]
-  public static extern global::System.IntPtr csp_systems_FeaturesQuotaResult_GetFeaturesQuotaInfo(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_FeaturesQuotaResult")]
-  public static extern void delete_csp_systems_FeaturesQuotaResult(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_QuotaSystem_GetTotalSpacesOwnedByUser")]
-  public static extern void csp_systems_QuotaSystem_GetTotalSpacesOwnedByUser(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_QuotaSystem_GetConcurrentUsersInSpace")]
-  public static extern void csp_systems_QuotaSystem_GetConcurrentUsersInSpace(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_QuotaSystem_GetTotalSpaceSizeInKilobytes")]
-  public static extern void csp_systems_QuotaSystem_GetTotalSpaceSizeInKilobytes(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_QuotaSystem_GetTierFeatureProgressForUser")]
-  public static extern void csp_systems_QuotaSystem_GetTierFeatureProgressForUser(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_QuotaSystem_GetTierFeatureProgressForSpace")]
-  public static extern void csp_systems_QuotaSystem_GetTierFeatureProgressForSpace(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_QuotaSystem_SetUserTier")]
-  public static extern void csp_systems_QuotaSystem_SetUserTier(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, string jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_QuotaSystem_GetCurrentUserTier")]
-  public static extern void csp_systems_QuotaSystem_GetCurrentUserTier(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_QuotaSystem_GetTierFeatureQuota")]
-  public static extern void csp_systems_QuotaSystem_GetTierFeatureQuota(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3, global::System.Runtime.InteropServices.HandleRef jarg4);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_QuotaSystem_GetTierFeaturesQuota")]
-  public static extern void csp_systems_QuotaSystem_GetTierFeaturesQuota(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_ScriptErrorData")]
+  public static extern void delete_csp_systems_ScriptErrorData(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ScriptSystem_Initialise")]
   public static extern void csp_systems_ScriptSystem_Initialise(global::System.Runtime.InteropServices.HandleRef jarg1);
@@ -11757,6 +11604,9 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ScriptSystem_RunScriptFile")]
   public static extern bool csp_systems_ScriptSystem_RunScriptFile(global::System.Runtime.InteropServices.HandleRef jarg1, long jarg2, string jarg3);
+
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ScriptSystem_SetScriptErrorCallback")]
+  public static extern void csp_systems_ScriptSystem_SetScriptErrorCallback(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_Sequence_Key_set")]
   public static extern void csp_systems_Sequence_Key_set(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2);
@@ -13019,19 +12869,13 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   public static extern void csp_systems_UserSystem_GetCustomerPortalUrl(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserSystem_GetCheckoutSessionUrl")]
-  public static extern void csp_systems_UserSystem_GetCheckoutSessionUrl(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
+  public static extern void csp_systems_UserSystem_GetCheckoutSessionUrl(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserSystem_SetUserPermissionsChangedCallback")]
   public static extern void csp_systems_UserSystem_SetUserPermissionsChangedCallback(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserSystem_RegisterSystemCallback")]
   public static extern void csp_systems_UserSystem_RegisterSystemCallback(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_VoipSystem_MuteLocalUser")]
-  public static extern void csp_systems_VoipSystem_MuteLocalUser(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_VoipSystem_IsLocalUserMuted")]
-  public static extern bool csp_systems_VoipSystem_IsLocalUserMuted(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_common_ApplicationSettingsList__SWIG_0")]
   public static extern global::System.IntPtr new_csp_common_ApplicationSettingsList__SWIG_0();
@@ -13960,72 +13804,6 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_common_EThirdPartyAuthenticationProvidersArray")]
   public static extern void delete_csp_common_EThirdPartyAuthenticationProvidersArray(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_common_FeatureLimitInfoArray__SWIG_0")]
-  public static extern global::System.IntPtr new_csp_common_FeatureLimitInfoArray__SWIG_0();
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_common_FeatureLimitInfoArray__SWIG_1")]
-  public static extern global::System.IntPtr new_csp_common_FeatureLimitInfoArray__SWIG_1(uint jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureLimitInfoArray_Size")]
-  public static extern uint csp_common_FeatureLimitInfoArray_Size(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureLimitInfoArray_IsEmpty")]
-  public static extern bool csp_common_FeatureLimitInfoArray_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureLimitInfoArray_getitemcopy")]
-  public static extern global::System.IntPtr csp_common_FeatureLimitInfoArray_getitemcopy(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureLimitInfoArray_getitem")]
-  public static extern global::System.IntPtr csp_common_FeatureLimitInfoArray_getitem(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureLimitInfoArray_setitem")]
-  public static extern void csp_common_FeatureLimitInfoArray_setitem(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureLimitInfoArray_Reverse__SWIG_0")]
-  public static extern void csp_common_FeatureLimitInfoArray_Reverse__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureLimitInfoArray_Reverse__SWIG_1")]
-  public static extern void csp_common_FeatureLimitInfoArray_Reverse__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureLimitInfoArray_Fill")]
-  public static extern void csp_common_FeatureLimitInfoArray_Fill(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_common_FeatureLimitInfoArray")]
-  public static extern void delete_csp_common_FeatureLimitInfoArray(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_common_FeatureQuotaInfoArray__SWIG_0")]
-  public static extern global::System.IntPtr new_csp_common_FeatureQuotaInfoArray__SWIG_0();
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_common_FeatureQuotaInfoArray__SWIG_1")]
-  public static extern global::System.IntPtr new_csp_common_FeatureQuotaInfoArray__SWIG_1(uint jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureQuotaInfoArray_Size")]
-  public static extern uint csp_common_FeatureQuotaInfoArray_Size(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureQuotaInfoArray_IsEmpty")]
-  public static extern bool csp_common_FeatureQuotaInfoArray_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureQuotaInfoArray_getitemcopy")]
-  public static extern global::System.IntPtr csp_common_FeatureQuotaInfoArray_getitemcopy(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureQuotaInfoArray_getitem")]
-  public static extern global::System.IntPtr csp_common_FeatureQuotaInfoArray_getitem(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureQuotaInfoArray_setitem")]
-  public static extern void csp_common_FeatureQuotaInfoArray_setitem(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureQuotaInfoArray_Reverse__SWIG_0")]
-  public static extern void csp_common_FeatureQuotaInfoArray_Reverse__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureQuotaInfoArray_Reverse__SWIG_1")]
-  public static extern void csp_common_FeatureQuotaInfoArray_Reverse__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_FeatureQuotaInfoArray_Fill")]
-  public static extern void csp_common_FeatureQuotaInfoArray_Fill(global::System.Runtime.InteropServices.HandleRef jarg1, global::System.Runtime.InteropServices.HandleRef jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_common_FeatureQuotaInfoArray")]
-  public static extern void delete_csp_common_FeatureQuotaInfoArray(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_common_GeoLocationArray__SWIG_0")]
   public static extern global::System.IntPtr new_csp_common_GeoLocationArray__SWIG_0();
 
@@ -14521,39 +14299,6 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_common_TicketedEventArray")]
   public static extern void delete_csp_common_TicketedEventArray(global::System.Runtime.InteropServices.HandleRef jarg1);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_common_TierFeaturesArray__SWIG_0")]
-  public static extern global::System.IntPtr new_csp_common_TierFeaturesArray__SWIG_0();
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_common_TierFeaturesArray__SWIG_1")]
-  public static extern global::System.IntPtr new_csp_common_TierFeaturesArray__SWIG_1(uint jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_TierFeaturesArray_Size")]
-  public static extern uint csp_common_TierFeaturesArray_Size(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_TierFeaturesArray_IsEmpty")]
-  public static extern bool csp_common_TierFeaturesArray_IsEmpty(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_TierFeaturesArray_getitemcopy")]
-  public static extern int csp_common_TierFeaturesArray_getitemcopy(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_TierFeaturesArray_getitem")]
-  public static extern int csp_common_TierFeaturesArray_getitem(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_TierFeaturesArray_setitem")]
-  public static extern void csp_common_TierFeaturesArray_setitem(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_TierFeaturesArray_Reverse__SWIG_0")]
-  public static extern void csp_common_TierFeaturesArray_Reverse__SWIG_0(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_TierFeaturesArray_Reverse__SWIG_1")]
-  public static extern void csp_common_TierFeaturesArray_Reverse__SWIG_1(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2, int jarg3);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_TierFeaturesArray_Fill")]
-  public static extern void csp_common_TierFeaturesArray_Fill(global::System.Runtime.InteropServices.HandleRef jarg1, int jarg2);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_common_TierFeaturesArray")]
-  public static extern void delete_csp_common_TierFeaturesArray(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_new_csp_common_VariantOptionInfoArray__SWIG_0")]
   public static extern global::System.IntPtr new_csp_common_VariantOptionInfoArray__SWIG_0();
 
@@ -14958,21 +14703,6 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_common_StringStringDictDict")]
   public static extern void delete_csp_common_StringStringDictDict(global::System.Runtime.InteropServices.HandleRef jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_AssetDetailBlobChangedNetworkEventData_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_common_AssetDetailBlobChangedNetworkEventData_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_ConversationNetworkEventData_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_common_ConversationNetworkEventData_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_AccessControlChangedNetworkEventData_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_common_AccessControlChangedNetworkEventData_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_SequenceChangedNetworkEventData_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_common_SequenceChangedNetworkEventData_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_AsyncCallCompletedEventData_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_common_AsyncCallCompletedEventData_SWIGUpcast(global::System.IntPtr jarg1);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_common_IAuthContextSwigImpl_IAuthContext_GetInterfaceCPtr")]
   public static extern global::System.IntPtr csp_common_IAuthContextSwigImpl_IAuthContext_GetInterfaceCPtr(global::System.IntPtr jarg1);
@@ -15579,24 +15309,6 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_MaintenanceSystem_SWIGUpcast")]
   public static extern global::System.IntPtr csp_systems_MaintenanceSystem_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeaturesLimitResult_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_systems_FeaturesLimitResult_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureLimitResult_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_systems_FeatureLimitResult_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_UserTierResult_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_systems_UserTierResult_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeatureQuotaResult_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_systems_FeatureQuotaResult_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_FeaturesQuotaResult_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_systems_FeaturesQuotaResult_SWIGUpcast(global::System.IntPtr jarg1);
-
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_QuotaSystem_SWIGUpcast")]
-  public static extern global::System.IntPtr csp_systems_QuotaSystem_SWIGUpcast(global::System.IntPtr jarg1);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ScriptSystem_IJSScriptRunner_GetInterfaceCPtr")]
   public static extern global::System.IntPtr csp_systems_ScriptSystem_IJSScriptRunner_GetInterfaceCPtr(global::System.IntPtr jarg1);

@@ -12,20 +12,20 @@ namespace csp.systems {
 
 #nullable enable
 
-public class FeatureLimitInfo : global::System.IDisposable {
+public class ScriptErrorData : global::System.IDisposable {
   private global::System.Runtime.InteropServices.HandleRef swigCPtr;
   protected bool swigCMemOwn;
 
-  internal FeatureLimitInfo(global::System.IntPtr cPtr, bool cMemoryOwn) {
+  internal ScriptErrorData(global::System.IntPtr cPtr, bool cMemoryOwn) {
     swigCMemOwn = cMemoryOwn;
     swigCPtr = new global::System.Runtime.InteropServices.HandleRef(this, cPtr);
   }
 
-  internal static global::System.Runtime.InteropServices.HandleRef getCPtr(FeatureLimitInfo obj) {
+  internal static global::System.Runtime.InteropServices.HandleRef getCPtr(ScriptErrorData obj) {
     return (obj == null) ? new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero) : obj.swigCPtr;
   }
 
-  internal static global::System.Runtime.InteropServices.HandleRef swigRelease(FeatureLimitInfo obj) {
+  internal static global::System.Runtime.InteropServices.HandleRef swigRelease(ScriptErrorData obj) {
     if (obj != null) {
       if (!obj.swigCMemOwn)
         throw new global::System.ApplicationException("Cannot release ownership as memory is not owned");
@@ -38,7 +38,7 @@ public class FeatureLimitInfo : global::System.IDisposable {
     }
   }
 
-  ~FeatureLimitInfo() {
+  ~ScriptErrorData() {
     Dispose(false);
   }
 
@@ -52,48 +52,44 @@ public class FeatureLimitInfo : global::System.IDisposable {
       if (swigCPtr.Handle != global::System.IntPtr.Zero) {
         if (swigCMemOwn) {
           swigCMemOwn = false;
-          ConnectedSpacesPlatformDotNetPINVOKE.delete_csp_systems_FeatureLimitInfo(swigCPtr);
+          ConnectedSpacesPlatformDotNetPINVOKE.delete_csp_systems_ScriptErrorData(swigCPtr);
         }
         swigCPtr = new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
       }
     }
   }
 
-  public FeatureLimitInfo() : this(ConnectedSpacesPlatformDotNetPINVOKE.new_csp_systems_FeatureLimitInfo(), true) {
-    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
-  }
-
-  public csp.systems.TierFeatures FeatureName {
+  public long ContextId {
     set {
-      ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_FeatureLimitInfo_FeatureName_set(swigCPtr, (int)value);
+      ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_ScriptErrorData_ContextId_set(swigCPtr, value);
       if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
     } 
     get {
-      csp.systems.TierFeatures ret = (csp.systems.TierFeatures)ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_FeatureLimitInfo_FeatureName_get(swigCPtr);
+      long ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_ScriptErrorData_ContextId_get(swigCPtr);
       if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
       return ret;
     } 
   }
 
-  public int ActivityCount {
+  public string ScriptName {
     set {
-      ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_FeatureLimitInfo_ActivityCount_set(swigCPtr, value);
+      ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_ScriptErrorData_ScriptName_set(swigCPtr, value);
       if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
     } 
     get {
-      int ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_FeatureLimitInfo_ActivityCount_get(swigCPtr);
+      string ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_ScriptErrorData_ScriptName_get(swigCPtr);
       if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
       return ret;
     } 
   }
 
-  public int Limit {
+  public string ErrorMessage {
     set {
-      ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_FeatureLimitInfo_Limit_set(swigCPtr, value);
+      ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_ScriptErrorData_ErrorMessage_set(swigCPtr, value);
       if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
     } 
     get {
-      int ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_FeatureLimitInfo_Limit_get(swigCPtr);
+      string ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_systems_ScriptErrorData_ErrorMessage_get(swigCPtr);
       if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
       return ret;
     } 
@@ -102,6 +98,10 @@ public class FeatureLimitInfo : global::System.IDisposable {
   // Any time this object is returned from an outer C++ object via reference, this is set
   // to prevent premature garbage collection causing premature C++ memory deallocation.
   public object OuterObjectPin { private get; set; }
+
+  public ScriptErrorData() : this(ConnectedSpacesPlatformDotNetPINVOKE.new_csp_systems_ScriptErrorData(), true) {
+    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
+  }
 
 }
 

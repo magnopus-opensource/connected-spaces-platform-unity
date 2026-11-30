@@ -11,20 +11,20 @@
 
 #nullable enable
 
-public class FeatureLimitCallbackAdapter : global::System.IDisposable {
+public class ScriptErrorCallbackAdapter : global::System.IDisposable {
   private global::System.Runtime.InteropServices.HandleRef swigCPtr;
   protected bool swigCMemOwn;
 
-  internal FeatureLimitCallbackAdapter(global::System.IntPtr cPtr, bool cMemoryOwn) {
+  internal ScriptErrorCallbackAdapter(global::System.IntPtr cPtr, bool cMemoryOwn) {
     swigCMemOwn = cMemoryOwn;
     swigCPtr = new global::System.Runtime.InteropServices.HandleRef(this, cPtr);
   }
 
-  internal static global::System.Runtime.InteropServices.HandleRef getCPtr(FeatureLimitCallbackAdapter obj) {
+  internal static global::System.Runtime.InteropServices.HandleRef getCPtr(ScriptErrorCallbackAdapter obj) {
     return (obj == null) ? new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero) : obj.swigCPtr;
   }
 
-  internal static global::System.Runtime.InteropServices.HandleRef swigRelease(FeatureLimitCallbackAdapter obj) {
+  internal static global::System.Runtime.InteropServices.HandleRef swigRelease(ScriptErrorCallbackAdapter obj) {
     if (obj != null) {
       if (!obj.swigCMemOwn)
         throw new global::System.ApplicationException("Cannot release ownership as memory is not owned");
@@ -36,9 +36,9 @@ public class FeatureLimitCallbackAdapter : global::System.IDisposable {
       return new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
     }
   }
-  private static System.Collections.Concurrent.ConcurrentDictionary<global::System.IntPtr, global::System.WeakReference<FeatureLimitCallbackAdapter>> IL2CPPInstances = new();
+  private static System.Collections.Concurrent.ConcurrentDictionary<global::System.IntPtr, global::System.WeakReference<ScriptErrorCallbackAdapter>> IL2CPPInstances = new();
 
-  ~FeatureLimitCallbackAdapter() {
+  ~ScriptErrorCallbackAdapter() {
     Dispose(false);
   }
 
@@ -52,7 +52,7 @@ public class FeatureLimitCallbackAdapter : global::System.IDisposable {
       if (swigCPtr.Handle != global::System.IntPtr.Zero) {
         if (swigCMemOwn) {
           swigCMemOwn = false;
-          ConnectedSpacesPlatformDotNetPINVOKE.delete_FeatureLimitCallbackAdapter(swigCPtr);
+          ConnectedSpacesPlatformDotNetPINVOKE.delete_ScriptErrorCallbackAdapter(swigCPtr);
         }
         var key = swigCPtr.Handle;
         swigCPtr = new global::System.Runtime.InteropServices.HandleRef(null, global::System.IntPtr.Zero);
@@ -61,21 +61,21 @@ public class FeatureLimitCallbackAdapter : global::System.IDisposable {
     }
   }
 
-  public virtual void Call(csp.systems.FeatureLimitResult result) {
-    ConnectedSpacesPlatformDotNetPINVOKE.FeatureLimitCallbackAdapter_Call(swigCPtr, csp.systems.FeatureLimitResult.getCPtr(result));
+  public virtual void Call(csp.systems.ScriptErrorData errorData) {
+    ConnectedSpacesPlatformDotNetPINVOKE.ScriptErrorCallbackAdapter_Call(swigCPtr, csp.systems.ScriptErrorData.getCPtr(errorData));
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
   }
 
-  public FeatureLimitCallbackAdapter() : this(ConnectedSpacesPlatformDotNetPINVOKE.new_FeatureLimitCallbackAdapter(), true) {
+  public ScriptErrorCallbackAdapter() : this(ConnectedSpacesPlatformDotNetPINVOKE.new_ScriptErrorCallbackAdapter(), true) {
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
     SwigDirectorConnect();
   }
 
   private void SwigDirectorConnect() {
     if (SwigDerivedClassHasMethod("Call", swigMethodTypes0))
-      swigDelegate0 = new SwigDelegateFeatureLimitCallbackAdapter_0(SwigDirectorMethodCall);
-    IL2CPPInstances[swigCPtr.Handle] = new global::System.WeakReference<FeatureLimitCallbackAdapter>(this);
-    ConnectedSpacesPlatformDotNetPINVOKE.FeatureLimitCallbackAdapter_director_connect(swigCPtr, swigDelegate0);
+      swigDelegate0 = new SwigDelegateScriptErrorCallbackAdapter_0(SwigDirectorMethodCall);
+    IL2CPPInstances[swigCPtr.Handle] = new global::System.WeakReference<ScriptErrorCallbackAdapter>(this);
+    ConnectedSpacesPlatformDotNetPINVOKE.ScriptErrorCallbackAdapter_director_connect(swigCPtr, swigDelegate0);
   }
 
   private bool SwigDerivedClassHasMethod(string methodName, global::System.Type[] methodTypes) {
@@ -103,7 +103,7 @@ public class FeatureLimitCallbackAdapter : global::System.IDisposable {
       if (!parametersMatch)
         continue;
 
-      if (methodInfo.IsVirtual && (methodInfo.DeclaringType.IsSubclassOf(typeof(FeatureLimitCallbackAdapter))) &&
+      if (methodInfo.IsVirtual && (methodInfo.DeclaringType.IsSubclassOf(typeof(ScriptErrorCallbackAdapter))) &&
         methodInfo.DeclaringType != methodInfo.GetBaseDefinition().DeclaringType) {
         return true;
       }
@@ -113,18 +113,18 @@ public class FeatureLimitCallbackAdapter : global::System.IDisposable {
   }
 
 #if !UNITY_EDITOR && ENABLE_IL2CPP
-  [AOT.MonoPInvokeCallback (typeof (SwigDelegateFeatureLimitCallbackAdapter_0))]
+  [AOT.MonoPInvokeCallback (typeof (SwigDelegateScriptErrorCallbackAdapter_0))]
 #endif
-  private static void SwigDirectorMethodCall(global::System.IntPtr result, global::System.IntPtr ObjectData) {
+  private static void SwigDirectorMethodCall(global::System.IntPtr errorData, global::System.IntPtr ObjectData) {
     if (IL2CPPInstances.TryGetValue(ObjectData, out var wr) && wr.TryGetTarget(out var self))
     {
-      self.Call(new csp.systems.FeatureLimitResult(result, true)) ;
+      self.Call(new csp.systems.ScriptErrorData(errorData, true)) ;
     }
   }
 
-  public delegate void SwigDelegateFeatureLimitCallbackAdapter_0(global::System.IntPtr result, global::System.IntPtr ObjectData);
+  public delegate void SwigDelegateScriptErrorCallbackAdapter_0(global::System.IntPtr errorData, global::System.IntPtr ObjectData);
 
-  private SwigDelegateFeatureLimitCallbackAdapter_0 swigDelegate0;
+  private SwigDelegateScriptErrorCallbackAdapter_0 swigDelegate0;
 
-  private static global::System.Type[] swigMethodTypes0 = new global::System.Type[] { typeof(csp.systems.FeatureLimitResult) };
+  private static global::System.Type[] swigMethodTypes0 = new global::System.Type[] { typeof(csp.systems.ScriptErrorData) };
 }
