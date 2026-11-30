@@ -171,4 +171,3 @@
 %include "CSP/Systems/Users/Profile.i"
 %include "CSP/Systems/Users/ThirdPartyAuthentication.i"
 %include "CSP/Systems/Users/UserSystem.i"
-
