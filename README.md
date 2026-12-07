@@ -71,8 +71,7 @@ ConnectedSpacesPlatformDotNet.EntityFetchCompleteCallback ENTITY_FETCH_CB = new 
 using OnlineRealtimeEngine realtimeEngine = new OnlineRealtimeEngine(
    SystemsManager.Get().GetMultiplayerConnection(),
    SystemsManager.Get().GetLogSystem(),
-   SystemsManager.Get().GetEventBus(),
-   SystemsManager.Get().GetScriptSystem());
+   SystemsManager.Get().GetEventBus());
 
 realtimeEngine.SetEntityFetchCompleteCallback(ENTITY_FETCH_CB);
 

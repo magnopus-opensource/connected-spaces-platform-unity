@@ -108,8 +108,7 @@ public class EndToEndTests : IDisposable
         using OnlineRealtimeEngine realtimeEngine = new OnlineRealtimeEngine(
            SystemsManager.Get().GetMultiplayerConnection(),
            SystemsManager.Get().GetLogSystem(),
-           SystemsManager.Get().GetEventBus(),
-           SystemsManager.Get().GetScriptSystem());
+           SystemsManager.Get().GetEventBus());
 
         await EnterSpace(space, realtimeEngine);
 
@@ -176,8 +175,7 @@ public class EndToEndTests : IDisposable
         using OnlineRealtimeEngine realtimeEngine = new OnlineRealtimeEngine(
            SystemsManager.Get().GetMultiplayerConnection(),
            SystemsManager.Get().GetLogSystem(),
-           SystemsManager.Get().GetEventBus(),
-           SystemsManager.Get().GetScriptSystem());
+           SystemsManager.Get().GetEventBus());
 
         await EnterSpace(space, realtimeEngine);
 

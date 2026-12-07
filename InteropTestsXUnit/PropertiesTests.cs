@@ -34,27 +34,24 @@ public class PropertiesTests
     }
 
     [Fact]
-    public void ListProperty()
+    public async Task ListProperty()
     {
-        using (TempMockScriptRunner mockScriptRunner = new TempMockScriptRunner())
-        {
-            using LogSystem logSystem = new LogSystem();
-            using OfflineRealtimeEngine realtimeEngine = new OfflineRealtimeEngine(logSystem, mockScriptRunner);
+        using LogSystem logSystem = new LogSystem();
+        using OfflineRealtimeEngine realtimeEngine = new OfflineRealtimeEngine(logSystem);
 
-            using SpaceEntity spaceEntityParent = new SpaceEntity(realtimeEngine, mockScriptRunner, logSystem);
+        using SpaceEntity spaceEntityParent = await realtimeEngine.CreateEntityAsync("spaceEntityParent", new SpaceTransform(), null);
 
-            csp.multiplayer.SplineSpaceComponent splineSpaceComponent = new csp.multiplayer.SplineSpaceComponent(logSystem, spaceEntityParent);
+        csp.multiplayer.SplineSpaceComponent splineSpaceComponent = new csp.multiplayer.SplineSpaceComponent(logSystem, spaceEntityParent);
 
-            Assert.Empty(splineSpaceComponent.GetWaypoints());
+        Assert.Empty(splineSpaceComponent.GetWaypoints());
 
-            // Insert two waypoints
-            splineSpaceComponent.SetWaypoints([new Vector3(1, 2, 3), new Vector3(4, 5, 6)]);
+        // Insert two waypoints
+        splineSpaceComponent.SetWaypoints([new Vector3(1, 2, 3), new Vector3(4, 5, 6)]);
 
-            // Verify the waypoints were set correctly
-            Assert.Equal(2, splineSpaceComponent.GetWaypoints().Count);
-            Assert.Equal(new Vector3(1, 2, 3), splineSpaceComponent.GetWaypoints()[0]);
-            Assert.Equal(new Vector3(4, 5, 6), splineSpaceComponent.GetWaypoints()[1]);
-        }
+        // Verify the waypoints were set correctly
+        Assert.Equal(2, splineSpaceComponent.GetWaypoints().Count);
+        Assert.Equal(new Vector3(1, 2, 3), splineSpaceComponent.GetWaypoints()[0]);
+        Assert.Equal(new Vector3(4, 5, 6), splineSpaceComponent.GetWaypoints()[1]);
     }
 
     [Fact]

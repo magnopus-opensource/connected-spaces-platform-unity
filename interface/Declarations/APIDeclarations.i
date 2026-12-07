@@ -20,7 +20,6 @@
 /* Note: Interfaces tend to be defined with %interface_impl such that they
  * are generated as true C# interfaces. See the individual .i files. */
 %include "CSP/Common/Interfaces/IAuthContext.i"
-%include "CSP/Common/Interfaces/IJSScriptRunner.i"
 %include "CSP/Common/Interfaces/IRealtimeEngine.i"
 %include "CSP/Common/Interfaces/IScriptBinding.i"
 
@@ -37,6 +36,7 @@
 // You can move these if you don't get a build error, probably CSP has changed under you to make this fine.
 %include "CSP/Multiplayer/Script/EntityScript.i"
 %include "CSP/Multiplayer/Script/EntityScriptMessages.i"
+%include "CSP/Multiplayer/Script/ScriptSystem.i"
 
 /* Multiplayer Top Level */
 %include "CSP/Multiplayer/ComponentBase.i"
@@ -134,9 +134,6 @@
 /* Maintenance */
 %include "CSP/Systems/Maintenance/Maintenance.i"
 %include "CSP/Systems/Maintenance/MaintenanceSystem.i"
-
-/* Analytics */
-%include "CSP/Systems/Script/ScriptSystem.i"
 
 /* Sequences */
 %include "CSP/Systems/Sequence/Sequence.i"

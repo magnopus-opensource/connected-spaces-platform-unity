@@ -47,9 +47,8 @@ public class InnerObjectPinTests
     public async Task InnerRefReturnDanglesAfterGCCollectsOwner()
     {
         using LogSystem logSystem = new LogSystem();
-        using TempMockScriptRunner mockScriptRunner = new TempMockScriptRunner();
         using LogSystem engineLogSystem = new LogSystem();
-        using OfflineRealtimeEngine realtimeEngine = new OfflineRealtimeEngine(engineLogSystem, mockScriptRunner);
+        using OfflineRealtimeEngine realtimeEngine = new OfflineRealtimeEngine(engineLogSystem);
 
         SpaceEntity parent = await realtimeEngine.CreateEntityAsync("TestEntity", new SpaceTransform(), null);
 
