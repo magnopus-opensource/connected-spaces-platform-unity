@@ -19,6 +19,10 @@ namespace csp
             {
                 return true;
             }
+            bool RunScriptWithErrorLog(int64_t /*ContextId*/, const csp::common::String& /*ScriptText*/, csp::common::String& /*OutError*/) override
+            {
+                return true;
+            }
             void RegisterScriptBinding(csp::common::IScriptBinding* /*ScriptBinding*/) override {}
             void UnregisterScriptBinding(csp::common::IScriptBinding* /*ScriptBinding*/) override {}
 

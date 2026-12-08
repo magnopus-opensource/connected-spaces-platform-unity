@@ -21,7 +21,6 @@
  * are generated as true C# interfaces. See the individual .i files. */
 %include "CSP/Common/Interfaces/IAuthContext.i"
 %include "CSP/Common/Interfaces/IJSScriptRunner.i"
-%include "CSP/Common/Interfaces/InvalidInterfaceUserError.i"
 %include "CSP/Common/Interfaces/IRealtimeEngine.i"
 %include "CSP/Common/Interfaces/IScriptBinding.i"
 
