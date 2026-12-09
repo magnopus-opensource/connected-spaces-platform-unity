@@ -15,4 +15,14 @@ public class RealtimeEngineTests
         ScriptSystem ScriptSystem = RealtimeEngine.GetScriptSystem();
         Assert.NotNull(ScriptSystem);
     }
+
+    [Fact]
+    public void SpaceEntityCanBeConstructedWithTheEngineScriptSystem()
+    {
+        using LogSystem LogSystem = new LogSystem();
+        using OfflineRealtimeEngine RealtimeEngine = new OfflineRealtimeEngine(LogSystem);
+        using SpaceEntity Entity = new SpaceEntity(RealtimeEngine, RealtimeEngine.GetScriptSystem(), LogSystem);
+
+        Assert.NotNull(Entity.GetScript());
+    }
 }
