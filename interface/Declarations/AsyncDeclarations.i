@@ -1438,28 +1438,6 @@ MAKE_AWAITABLE(csp::systems::UserSystem,
            ARGLIST(inEmail, inRedirectUrl)
 )
 
-MAKE_AWAITABLE(csp::systems::UserSystem,
-           GetCustomerPortalUrl,
-           StringResultCallback,
-           StringResultCallbackAdapter,
-           ARGLIST(csp.systems.StringResult result),
-           ARGLIST(csp.systems.StringResult),
-           ARGLIST(result),
-           ARGLIST(string userId),
-           ARGLIST(userId)
-)
-
-MAKE_AWAITABLE(csp::systems::UserSystem,
-           GetCheckoutSessionUrl,
-           StringResultCallback,
-           StringResultCallbackAdapter,
-           ARGLIST(csp.systems.StringResult result),
-           ARGLIST(csp.systems.StringResult),
-           ARGLIST(result),
-           ARGLIST(string tierName),
-           ARGLIST(tierName)
-)
-
 /* SettingsSystem Async Functions */
 
 MAKE_AWAITABLE(csp::systems::SettingsSystem,
