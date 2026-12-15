@@ -255,6 +255,17 @@ public class CinematicCameraSpaceComponent : csp.multiplayer.ComponentBase, IThi
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
   }
 
+  public bool GetIsVisible() {
+    bool ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_CinematicCameraSpaceComponent_GetIsVisible(swigCPtr);
+    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
+    return ret;
+  }
+
+  public void SetIsVisible(bool InValue) {
+    ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_CinematicCameraSpaceComponent_SetIsVisible(swigCPtr, InValue);
+    if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();
+  }
+
   public virtual bool GetIsEnabled() {
     bool ret = ConnectedSpacesPlatformDotNetPINVOKE.csp_multiplayer_CinematicCameraSpaceComponent_GetIsEnabled(swigCPtr);
     if (ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Pending) throw ConnectedSpacesPlatformDotNetPINVOKE.SWIGPendingException.Retrieve();

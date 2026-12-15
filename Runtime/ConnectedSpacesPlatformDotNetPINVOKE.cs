@@ -8464,6 +8464,12 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_CinematicCameraSpaceComponent_SetIsViewerCamera")]
   public static extern void csp_multiplayer_CinematicCameraSpaceComponent_SetIsViewerCamera(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
 
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_CinematicCameraSpaceComponent_GetIsVisible")]
+  public static extern bool csp_multiplayer_CinematicCameraSpaceComponent_GetIsVisible(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_CinematicCameraSpaceComponent_SetIsVisible")]
+  public static extern void csp_multiplayer_CinematicCameraSpaceComponent_SetIsVisible(global::System.Runtime.InteropServices.HandleRef jarg1, bool jarg2);
+
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_multiplayer_CinematicCameraSpaceComponent_GetIsEnabled")]
   public static extern bool csp_multiplayer_CinematicCameraSpaceComponent_GetIsEnabled(global::System.Runtime.InteropServices.HandleRef jarg1);
 
@@ -11734,9 +11740,6 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_HotspotSequenceSystem_DeleteHotspotGroup")]
   public static extern void csp_systems_HotspotSequenceSystem_DeleteHotspotGroup(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
-  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_HotspotSequenceSystem")]
-  public static extern void delete_csp_systems_HotspotSequenceSystem(global::System.Runtime.InteropServices.HandleRef jarg1);
-
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_HotspotSequenceSystem_RemoveItemFromGroups")]
   public static extern void csp_systems_HotspotSequenceSystem_RemoveItemFromGroups(global::System.Runtime.InteropServices.HandleRef jarg1, string jarg2, global::System.Runtime.InteropServices.HandleRef jarg3);
 
@@ -11745,6 +11748,9 @@ class ConnectedSpacesPlatformDotNetPINVOKE {
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_HotspotSequenceSystem_RegisterSystemCallback")]
   public static extern void csp_systems_HotspotSequenceSystem_RegisterSystemCallback(global::System.Runtime.InteropServices.HandleRef jarg1);
+
+  [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_delete_csp_systems_HotspotSequenceSystem")]
+  public static extern void delete_csp_systems_HotspotSequenceSystem(global::System.Runtime.InteropServices.HandleRef jarg1);
 
   [global::System.Runtime.InteropServices.DllImport(ConnectedSpacesPlatformDotNetPINVOKE.LibName, EntryPoint="CSharp_csp_systems_ApplicationSettingsResult_GetApplicationSettings")]
   public static extern global::System.IntPtr csp_systems_ApplicationSettingsResult_GetApplicationSettings(global::System.Runtime.InteropServices.HandleRef jarg1);
