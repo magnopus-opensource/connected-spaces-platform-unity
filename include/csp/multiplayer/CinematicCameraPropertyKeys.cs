@@ -26,6 +26,7 @@ public enum CinematicCameraPropertyKeys : ushort {
   ThirdPartyComponentRef,
   FocusDistance,
   DepthOfFieldEnabled,
+  IsVisible,
   Num
 }
 
